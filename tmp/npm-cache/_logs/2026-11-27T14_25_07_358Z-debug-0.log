@@ -1,0 +1,27 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.16.0
+2 info using node@v24.18.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Tarun\Desktop\Kora Apparel\.npmrc
+5 silly config load:file:C:\Users\Tarun\.npmrc
+6 silly config load:file:C:\Users\Tarun\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm ls next prisma typescript
+8 verbose argv "ls" "next" "prisma" "typescript" "--cache" ".\\tmp\\npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\Tarun\Desktop\Kora Apparel\tmp\npm-cache\_logs\2026-11-27T14_25_07_358Z-
+10 verbose logfile C:\Users\Tarun\Desktop\Kora Apparel\tmp\npm-cache\_logs\2026-11-27T14_25_07_358Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+14 verbose stack Error: invalid: next@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\next
+14 verbose stack     at LS.exec (C:\Program Files\nodejs\node_modules\npm\lib\commands\ls.js:204:9)
+14 verbose stack     at async Npm.exec (C:\Program Files\nodejs\node_modules\npm\lib\npm.js:193:9)
+14 verbose stack     at async module.exports (C:\Program Files\nodejs\node_modules\npm\lib\cli\entry.js:67:5)
+15 error code ELSPROBLEMS
+16 error invalid: next@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\next
+17 verbose cwd C:\Users\Tarun\Desktop\Kora Apparel
+18 verbose os Windows_NT 10.0.26200
+19 verbose node v24.18.0
+20 verbose npm  v11.16.0
+21 verbose exit 1
+22 verbose code 1
+23 error A complete log of this run can be found in: C:\Users\Tarun\Desktop\Kora Apparel\tmp\npm-cache\_logs\2026-11-27T14_25_07_358Z-debug-0.log

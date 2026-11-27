@@ -1,0 +1,1 @@
+export default function LoginPage() { return <main className="empty-page"><p className="eyebrow">ACCOUNT</p><h1>Sign in</h1><p>Authentication UI is introduced with the customer account slice. No guest checkout will be enabled.</p></main>; }

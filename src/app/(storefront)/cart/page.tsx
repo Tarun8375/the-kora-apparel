@@ -1,0 +1,1 @@
+export default function CartPage() { return <main className="empty-page"><p className="eyebrow">BAG</p><h1>Your bag is empty</h1><p>Cart data is database-backed in the commerce slice; no illustrative products are shown.</p></main>; }

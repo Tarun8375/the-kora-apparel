@@ -1,0 +1,352 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.16.0
+2 info using node@v24.18.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Tarun\Desktop\Kora Apparel\.npmrc
+5 silly config load:file:C:\Users\Tarun\.npmrc
+6 silly config load:file:C:\Users\Tarun\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm ls
+8 verbose argv "ls" "--depth" "0" "--cache" ".\\tmp\\npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\Tarun\Desktop\Kora Apparel\tmp\npm-cache\_logs\2026-11-27T14_17_42_391Z-
+10 verbose logfile C:\Users\Tarun\Desktop\Kora Apparel\tmp\npm-cache\_logs\2026-11-27T14_17_42_391Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 verbose stack Error: extraneous: @auth/core@0.34.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@auth\core
+13 verbose stack extraneous: @eslint-community/regexpp@4.12.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint-community\regexpp
+13 verbose stack extraneous: @eslint/config-array@0.21.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint\config-array
+13 verbose stack extraneous: @eslint/config-helpers@0.4.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint\config-helpers
+13 verbose stack extraneous: @eslint/core@0.17.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint\core
+13 verbose stack extraneous: @eslint/eslintrc@3.3.7 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint\eslintrc
+13 verbose stack extraneous: @eslint/object-schema@2.1.7 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint\object-schema
+13 verbose stack extraneous: @eslint/plugin-kit@0.4.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint\plugin-kit
+13 verbose stack extraneous: @humanfs/core@0.19.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@humanfs\core
+13 verbose stack extraneous: @humanfs/node@0.16.8 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@humanfs\node
+13 verbose stack extraneous: @humanfs/types@0.15.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@humanfs\types
+13 verbose stack extraneous: @humanwhocodes/module-importer@1.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@humanwhocodes\module-importer
+13 verbose stack extraneous: @humanwhocodes/retry@0.4.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@humanwhocodes\retry
+13 verbose stack extraneous: @img/colour@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@img\colour
+13 verbose stack extraneous: @img/sharp-win32-x64@0.35.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@img\sharp-win32-x64
+13 verbose stack extraneous: @mongodb-js/saslprep@1.6.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@mongodb-js\saslprep
+13 verbose stack extraneous: @next/env@16.4.6 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@next\env
+13 verbose stack extraneous: @next/swc-win32-x64-msvc@16.4.6 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@next\swc-win32-x64-msvc
+13 verbose stack invalid: @prisma/client@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@prisma\client
+13 verbose stack extraneous: @swc/helpers@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@swc\helpers
+13 verbose stack extraneous: @types/cookie@0.6.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@types\cookie
+13 verbose stack extraneous: @types/json-schema@7.0.15 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@types\json-schema
+13 verbose stack extraneous: @types/webidl-conversions@7.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@types\webidl-conversions
+13 verbose stack extraneous: @types/whatwg-url@13.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@types\whatwg-url
+13 verbose stack extraneous: @typescript-eslint/type-utils@8.56.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@typescript-eslint\type-utils
+13 verbose stack extraneous: acorn-jsx@5.3.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\acorn-jsx
+13 verbose stack extraneous: acorn@8.19.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\acorn
+13 verbose stack extraneous: ajv@6.15.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\ajv
+13 verbose stack extraneous: argparse@2.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\argparse
+13 verbose stack extraneous: aria-query@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\aria-query
+13 verbose stack extraneous: array-buffer-byte-length@1.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\array-buffer-byte-length
+13 verbose stack extraneous: arraybuffer.prototype.slice@1.0.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\arraybuffer.prototype.slice
+13 verbose stack extraneous: ast-types-flow@0.0.8 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\ast-types-flow
+13 verbose stack extraneous: async-function@1.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\async-function
+13 verbose stack extraneous: available-typed-arrays@1.0.7 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\available-typed-arrays
+13 verbose stack extraneous: axe-core@4.14.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\axe-core
+13 verbose stack extraneous: axobject-query@4.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\axobject-query
+13 verbose stack extraneous: bson@7.3.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\bson
+13 verbose stack extraneous: callsites@3.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\callsites
+13 verbose stack extraneous: chalk@4.1.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\chalk
+13 verbose stack extraneous: client-only@0.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\client-only
+13 verbose stack extraneous: cross-spawn@7.0.6 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\cross-spawn
+13 verbose stack extraneous: damerau-levenshtein@1.0.8 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\damerau-levenshtein
+13 verbose stack extraneous: data-view-buffer@1.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\data-view-buffer
+13 verbose stack extraneous: data-view-byte-length@1.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\data-view-byte-length
+13 verbose stack extraneous: data-view-byte-offset@1.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\data-view-byte-offset
+13 verbose stack extraneous: deep-is@0.1.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\deep-is
+13 verbose stack extraneous: emoji-regex@9.2.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\emoji-regex
+13 verbose stack extraneous: es-abstract-get@1.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\es-abstract-get
+13 verbose stack extraneous: es-to-primitive@1.3.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\es-to-primitive
+13 verbose stack extraneous: escape-string-regexp@4.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\escape-string-regexp
+13 verbose stack extraneous: eslint-scope@8.4.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\eslint-scope
+13 verbose stack extraneous: eslint-visitor-keys@4.2.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\eslint-visitor-keys
+13 verbose stack invalid: eslint@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\eslint
+13 verbose stack extraneous: espree@10.4.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\espree
+13 verbose stack extraneous: esquery@1.7.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\esquery
+13 verbose stack extraneous: esrecurse@4.3.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\esrecurse
+13 verbose stack extraneous: fast-deep-equal@3.1.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\fast-deep-equal
+13 verbose stack extraneous: fast-json-stable-stringify@2.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\fast-json-stable-stringify
+13 verbose stack extraneous: fast-levenshtein@2.0.6 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\fast-levenshtein
+13 verbose stack extraneous: file-entry-cache@8.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\file-entry-cache
+13 verbose stack extraneous: find-up@5.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\find-up
+13 verbose stack extraneous: flat-cache@4.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\flat-cache
+13 verbose stack extraneous: flatted@3.4.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\flatted
+13 verbose stack extraneous: for-each@0.3.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\for-each
+13 verbose stack extraneous: function.prototype.name@1.2.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\function.prototype.name
+13 verbose stack extraneous: generator-function@2.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\generator-function
+13 verbose stack extraneous: get-symbol-description@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\get-symbol-description
+13 verbose stack extraneous: glob-parent@6.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\glob-parent
+13 verbose stack extraneous: globals@14.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\globals
+13 verbose stack extraneous: has-bigints@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\has-bigints
+13 verbose stack extraneous: has-flag@4.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\has-flag
+13 verbose stack extraneous: ignore@5.3.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\ignore
+13 verbose stack extraneous: import-fresh@3.3.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\import-fresh
+13 verbose stack extraneous: imurmurhash@0.1.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\imurmurhash
+13 verbose stack extraneous: is-array-buffer@3.0.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-array-buffer
+13 verbose stack extraneous: is-async-function@2.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-async-function
+13 verbose stack extraneous: is-bigint@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-bigint
+13 verbose stack extraneous: is-boolean-object@1.2.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-boolean-object
+13 verbose stack extraneous: is-callable@1.2.7 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-callable
+13 verbose stack extraneous: is-data-view@1.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-data-view
+13 verbose stack extraneous: is-date-object@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-date-object
+13 verbose stack extraneous: is-document.all@1.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-document.all
+13 verbose stack extraneous: is-finalizationregistry@1.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-finalizationregistry
+13 verbose stack extraneous: is-generator-function@1.1.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-generator-function
+13 verbose stack extraneous: is-map@2.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-map
+13 verbose stack extraneous: is-negative-zero@2.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-negative-zero
+13 verbose stack extraneous: is-number-object@1.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-number-object
+13 verbose stack extraneous: is-regex@1.2.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-regex
+13 verbose stack extraneous: is-set@2.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-set
+13 verbose stack extraneous: is-shared-array-buffer@1.0.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-shared-array-buffer
+13 verbose stack extraneous: is-symbol@1.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-symbol
+13 verbose stack extraneous: is-typed-array@1.1.15 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-typed-array
+13 verbose stack extraneous: is-weakmap@2.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-weakmap
+13 verbose stack extraneous: is-weakref@1.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-weakref
+13 verbose stack extraneous: is-weakset@2.0.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-weakset
+13 verbose stack extraneous: isarray@2.0.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\isarray
+13 verbose stack extraneous: isexe@2.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\isexe
+13 verbose stack extraneous: js-yaml@4.3.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\js-yaml
+13 verbose stack extraneous: json-buffer@3.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\json-buffer
+13 verbose stack extraneous: json-schema-traverse@0.4.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\json-schema-traverse
+13 verbose stack extraneous: json-stable-stringify-without-jsonify@1.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\json-stable-stringify-without-jsonify
+13 verbose stack extraneous: kareem@3.4.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\kareem
+13 verbose stack extraneous: keyv@4.5.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\keyv
+13 verbose stack extraneous: language-subtag-registry@0.3.23 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\language-subtag-registry
+13 verbose stack extraneous: language-tags@1.0.9 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\language-tags
+13 verbose stack extraneous: levn@0.4.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\levn
+13 verbose stack extraneous: locate-path@6.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\locate-path
+13 verbose stack extraneous: lodash.merge@4.6.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\lodash.merge
+13 verbose stack extraneous: memory-pager@1.5.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\memory-pager
+13 verbose stack extraneous: mongodb-connection-string-url@7.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\mongodb-connection-string-url
+13 verbose stack extraneous: mongodb@7.9.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\mongodb
+13 verbose stack invalid: mongoose@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\mongoose
+13 verbose stack extraneous: mpath@0.9.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\mpath
+13 verbose stack extraneous: mquery@6.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\mquery
+13 verbose stack extraneous: natural-compare@1.4.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\natural-compare
+13 verbose stack invalid: next@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\next
+13 verbose stack extraneous: oauth4webapi@2.17.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\oauth4webapi
+13 verbose stack extraneous: optionator@0.9.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\optionator
+13 verbose stack extraneous: own-keys@1.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\own-keys
+13 verbose stack extraneous: p-limit@3.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\p-limit
+13 verbose stack extraneous: p-locate@5.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\p-locate
+13 verbose stack extraneous: parent-module@1.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\parent-module
+13 verbose stack extraneous: path-key@3.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\path-key
+13 verbose stack extraneous: possible-typed-array-names@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\possible-typed-array-names
+13 verbose stack extraneous: prelude-ls@1.2.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\prelude-ls
+13 verbose stack extraneous: punycode@2.3.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\punycode
+13 verbose stack extraneous: reflect.getprototypeof@1.0.10 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\reflect.getprototypeof
+13 verbose stack extraneous: resolve-from@4.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\resolve-from
+13 verbose stack extraneous: safe-array-concat@1.1.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\safe-array-concat
+13 verbose stack extraneous: safe-push-apply@1.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\safe-push-apply
+13 verbose stack extraneous: safe-regex-test@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\safe-regex-test
+13 verbose stack extraneous: set-proto@1.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\set-proto
+13 verbose stack extraneous: sharp@0.35.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\sharp
+13 verbose stack extraneous: shebang-command@2.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\shebang-command
+13 verbose stack extraneous: shebang-regex@3.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\shebang-regex
+13 verbose stack extraneous: sift@17.1.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\sift
+13 verbose stack extraneous: sparse-bitfield@3.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\sparse-bitfield
+13 verbose stack extraneous: stop-iteration-iterator@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\stop-iteration-iterator
+13 verbose stack extraneous: string.prototype.includes@2.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\string.prototype.includes
+13 verbose stack extraneous: string.prototype.trim@1.2.11 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\string.prototype.trim
+13 verbose stack extraneous: string.prototype.trimstart@1.0.8 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\string.prototype.trimstart
+13 verbose stack extraneous: strip-json-comments@3.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\strip-json-comments
+13 verbose stack extraneous: styled-jsx@5.1.6 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\styled-jsx
+13 verbose stack extraneous: supports-color@7.2.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\supports-color
+13 verbose stack extraneous: tr46@6.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\tr46
+13 verbose stack extraneous: tslib@2.9.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\tslib
+13 verbose stack extraneous: type-check@0.4.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\type-check
+13 verbose stack extraneous: typed-array-buffer@1.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\typed-array-buffer
+13 verbose stack extraneous: typed-array-byte-length@1.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\typed-array-byte-length
+13 verbose stack extraneous: typed-array-byte-offset@1.0.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\typed-array-byte-offset
+13 verbose stack extraneous: typed-array-length@1.0.8 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\typed-array-length
+13 verbose stack extraneous: unbox-primitive@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\unbox-primitive
+13 verbose stack extraneous: uri-js@4.4.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\uri-js
+13 verbose stack extraneous: webidl-conversions@8.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\webidl-conversions
+13 verbose stack extraneous: whatwg-url@15.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\whatwg-url
+13 verbose stack extraneous: which-boxed-primitive@1.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\which-boxed-primitive
+13 verbose stack extraneous: which-builtin-type@1.2.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\which-builtin-type
+13 verbose stack extraneous: which-collection@1.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\which-collection
+13 verbose stack extraneous: which-typed-array@1.1.24 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\which-typed-array
+13 verbose stack extraneous: which@2.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\which
+13 verbose stack extraneous: word-wrap@1.2.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\word-wrap
+13 verbose stack extraneous: yocto-queue@0.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\yocto-queue
+13 verbose stack invalid: zod@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\zod
+13 verbose stack     at LS.exec (C:\Program Files\nodejs\node_modules\npm\lib\commands\ls.js:204:9)
+13 verbose stack     at async Npm.exec (C:\Program Files\nodejs\node_modules\npm\lib\npm.js:193:9)
+13 verbose stack     at async module.exports (C:\Program Files\nodejs\node_modules\npm\lib\cli\entry.js:67:5)
+14 error code ELSPROBLEMS
+15 error extraneous: @auth/core@0.34.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@auth\core
+15 error extraneous: @eslint-community/regexpp@4.12.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint-community\regexpp
+15 error extraneous: @eslint/config-array@0.21.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint\config-array
+15 error extraneous: @eslint/config-helpers@0.4.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint\config-helpers
+15 error extraneous: @eslint/core@0.17.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint\core
+15 error extraneous: @eslint/eslintrc@3.3.7 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint\eslintrc
+15 error extraneous: @eslint/object-schema@2.1.7 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint\object-schema
+15 error extraneous: @eslint/plugin-kit@0.4.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@eslint\plugin-kit
+15 error extraneous: @humanfs/core@0.19.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@humanfs\core
+15 error extraneous: @humanfs/node@0.16.8 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@humanfs\node
+15 error extraneous: @humanfs/types@0.15.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@humanfs\types
+15 error extraneous: @humanwhocodes/module-importer@1.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@humanwhocodes\module-importer
+15 error extraneous: @humanwhocodes/retry@0.4.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@humanwhocodes\retry
+15 error extraneous: @img/colour@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@img\colour
+15 error extraneous: @img/sharp-win32-x64@0.35.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@img\sharp-win32-x64
+15 error extraneous: @mongodb-js/saslprep@1.6.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@mongodb-js\saslprep
+15 error extraneous: @next/env@16.4.6 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@next\env
+15 error extraneous: @next/swc-win32-x64-msvc@16.4.6 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@next\swc-win32-x64-msvc
+15 error invalid: @prisma/client@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@prisma\client
+15 error extraneous: @swc/helpers@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@swc\helpers
+15 error extraneous: @types/cookie@0.6.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@types\cookie
+15 error extraneous: @types/json-schema@7.0.15 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@types\json-schema
+15 error extraneous: @types/webidl-conversions@7.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@types\webidl-conversions
+15 error extraneous: @types/whatwg-url@13.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@types\whatwg-url
+15 error extraneous: @typescript-eslint/type-utils@8.56.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\@typescript-eslint\type-utils
+15 error extraneous: acorn-jsx@5.3.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\acorn-jsx
+15 error extraneous: acorn@8.19.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\acorn
+15 error extraneous: ajv@6.15.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\ajv
+15 error extraneous: argparse@2.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\argparse
+15 error extraneous: aria-query@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\aria-query
+15 error extraneous: array-buffer-byte-length@1.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\array-buffer-byte-length
+15 error extraneous: arraybuffer.prototype.slice@1.0.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\arraybuffer.prototype.slice
+15 error extraneous: ast-types-flow@0.0.8 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\ast-types-flow
+15 error extraneous: async-function@1.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\async-function
+15 error extraneous: available-typed-arrays@1.0.7 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\available-typed-arrays
+15 error extraneous: axe-core@4.14.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\axe-core
+15 error extraneous: axobject-query@4.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\axobject-query
+15 error extraneous: bson@7.3.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\bson
+15 error extraneous: callsites@3.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\callsites
+15 error extraneous: chalk@4.1.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\chalk
+15 error extraneous: client-only@0.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\client-only
+15 error extraneous: cross-spawn@7.0.6 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\cross-spawn
+15 error extraneous: damerau-levenshtein@1.0.8 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\damerau-levenshtein
+15 error extraneous: data-view-buffer@1.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\data-view-buffer
+15 error extraneous: data-view-byte-length@1.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\data-view-byte-length
+15 error extraneous: data-view-byte-offset@1.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\data-view-byte-offset
+15 error extraneous: deep-is@0.1.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\deep-is
+15 error extraneous: emoji-regex@9.2.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\emoji-regex
+15 error extraneous: es-abstract-get@1.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\es-abstract-get
+15 error extraneous: es-to-primitive@1.3.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\es-to-primitive
+15 error extraneous: escape-string-regexp@4.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\escape-string-regexp
+15 error extraneous: eslint-scope@8.4.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\eslint-scope
+15 error extraneous: eslint-visitor-keys@4.2.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\eslint-visitor-keys
+15 error invalid: eslint@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\eslint
+15 error extraneous: espree@10.4.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\espree
+15 error extraneous: esquery@1.7.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\esquery
+15 error extraneous: esrecurse@4.3.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\esrecurse
+15 error extraneous: fast-deep-equal@3.1.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\fast-deep-equal
+15 error extraneous: fast-json-stable-stringify@2.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\fast-json-stable-stringify
+15 error extraneous: fast-levenshtein@2.0.6 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\fast-levenshtein
+15 error extraneous: file-entry-cache@8.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\file-entry-cache
+15 error extraneous: find-up@5.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\find-up
+15 error extraneous: flat-cache@4.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\flat-cache
+15 error extraneous: flatted@3.4.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\flatted
+15 error extraneous: for-each@0.3.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\for-each
+15 error extraneous: function.prototype.name@1.2.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\function.prototype.name
+15 error extraneous: generator-function@2.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\generator-function
+15 error extraneous: get-symbol-description@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\get-symbol-description
+15 error extraneous: glob-parent@6.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\glob-parent
+15 error extraneous: globals@14.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\globals
+15 error extraneous: has-bigints@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\has-bigints
+15 error extraneous: has-flag@4.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\has-flag
+15 error extraneous: ignore@5.3.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\ignore
+15 error extraneous: import-fresh@3.3.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\import-fresh
+15 error extraneous: imurmurhash@0.1.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\imurmurhash
+15 error extraneous: is-array-buffer@3.0.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-array-buffer
+15 error extraneous: is-async-function@2.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-async-function
+15 error extraneous: is-bigint@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-bigint
+15 error extraneous: is-boolean-object@1.2.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-boolean-object
+15 error extraneous: is-callable@1.2.7 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-callable
+15 error extraneous: is-data-view@1.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-data-view
+15 error extraneous: is-date-object@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-date-object
+15 error extraneous: is-document.all@1.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-document.all
+15 error extraneous: is-finalizationregistry@1.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-finalizationregistry
+15 error extraneous: is-generator-function@1.1.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-generator-function
+15 error extraneous: is-map@2.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-map
+15 error extraneous: is-negative-zero@2.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-negative-zero
+15 error extraneous: is-number-object@1.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-number-object
+15 error extraneous: is-regex@1.2.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-regex
+15 error extraneous: is-set@2.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-set
+15 error extraneous: is-shared-array-buffer@1.0.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-shared-array-buffer
+15 error extraneous: is-symbol@1.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-symbol
+15 error extraneous: is-typed-array@1.1.15 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-typed-array
+15 error extraneous: is-weakmap@2.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-weakmap
+15 error extraneous: is-weakref@1.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-weakref
+15 error extraneous: is-weakset@2.0.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\is-weakset
+15 error extraneous: isarray@2.0.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\isarray
+15 error extraneous: isexe@2.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\isexe
+15 error extraneous: js-yaml@4.3.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\js-yaml
+15 error extraneous: json-buffer@3.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\json-buffer
+15 error extraneous: json-schema-traverse@0.4.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\json-schema-traverse
+15 error extraneous: json-stable-stringify-without-jsonify@1.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\json-stable-stringify-without-jsonify
+15 error extraneous: kareem@3.4.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\kareem
+15 error extraneous: keyv@4.5.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\keyv
+15 error extraneous: language-subtag-registry@0.3.23 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\language-subtag-registry
+15 error extraneous: language-tags@1.0.9 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\language-tags
+15 error extraneous: levn@0.4.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\levn
+15 error extraneous: locate-path@6.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\locate-path
+15 error extraneous: lodash.merge@4.6.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\lodash.merge
+15 error extraneous: memory-pager@1.5.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\memory-pager
+15 error extraneous: mongodb-connection-string-url@7.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\mongodb-connection-string-url
+15 error extraneous: mongodb@7.9.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\mongodb
+15 error invalid: mongoose@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\mongoose
+15 error extraneous: mpath@0.9.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\mpath
+15 error extraneous: mquery@6.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\mquery
+15 error extraneous: natural-compare@1.4.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\natural-compare
+15 error invalid: next@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\next
+15 error extraneous: oauth4webapi@2.17.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\oauth4webapi
+15 error extraneous: optionator@0.9.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\optionator
+15 error extraneous: own-keys@1.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\own-keys
+15 error extraneous: p-limit@3.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\p-limit
+15 error extraneous: p-locate@5.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\p-locate
+15 error extraneous: parent-module@1.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\parent-module
+15 error extraneous: path-key@3.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\path-key
+15 error extraneous: possible-typed-array-names@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\possible-typed-array-names
+15 error extraneous: prelude-ls@1.2.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\prelude-ls
+15 error extraneous: punycode@2.3.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\punycode
+15 error extraneous: reflect.getprototypeof@1.0.10 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\reflect.getprototypeof
+15 error extraneous: resolve-from@4.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\resolve-from
+15 error extraneous: safe-array-concat@1.1.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\safe-array-concat
+15 error extraneous: safe-push-apply@1.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\safe-push-apply
+15 error extraneous: safe-regex-test@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\safe-regex-test
+15 error extraneous: set-proto@1.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\set-proto
+15 error extraneous: sharp@0.35.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\sharp
+15 error extraneous: shebang-command@2.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\shebang-command
+15 error extraneous: shebang-regex@3.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\shebang-regex
+15 error extraneous: sift@17.1.4 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\sift
+15 error extraneous: sparse-bitfield@3.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\sparse-bitfield
+15 error extraneous: stop-iteration-iterator@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\stop-iteration-iterator
+15 error extraneous: string.prototype.includes@2.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\string.prototype.includes
+15 error extraneous: string.prototype.trim@1.2.11 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\string.prototype.trim
+15 error extraneous: string.prototype.trimstart@1.0.8 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\string.prototype.trimstart
+15 error extraneous: strip-json-comments@3.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\strip-json-comments
+15 error extraneous: styled-jsx@5.1.6 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\styled-jsx
+15 error extraneous: supports-color@7.2.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\supports-color
+15 error extraneous: tr46@6.0.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\tr46
+15 error extraneous: tslib@2.9.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\tslib
+15 error extraneous: type-check@0.4.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\type-check
+15 error extraneous: typed-array-buffer@1.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\typed-array-buffer
+15 error extraneous: typed-array-byte-length@1.0.3 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\typed-array-byte-length
+15 error extraneous: typed-array-byte-offset@1.0.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\typed-array-byte-offset
+15 error extraneous: typed-array-length@1.0.8 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\typed-array-length
+15 error extraneous: unbox-primitive@1.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\unbox-primitive
+15 error extraneous: uri-js@4.4.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\uri-js
+15 error extraneous: webidl-conversions@8.0.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\webidl-conversions
+15 error extraneous: whatwg-url@15.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\whatwg-url
+15 error extraneous: which-boxed-primitive@1.1.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\which-boxed-primitive
+15 error extraneous: which-builtin-type@1.2.1 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\which-builtin-type
+15 error extraneous: which-collection@1.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\which-collection
+15 error extraneous: which-typed-array@1.1.24 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\which-typed-array
+15 error extraneous: which@2.0.2 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\which
+15 error extraneous: word-wrap@1.2.5 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\word-wrap
+15 error extraneous: yocto-queue@0.1.0 C:\Users\Tarun\Desktop\Kora Apparel\node_modules\yocto-queue
+15 error invalid: zod@ C:\Users\Tarun\Desktop\Kora Apparel\node_modules\zod
+16 verbose cwd C:\Users\Tarun\Desktop\Kora Apparel
+17 verbose os Windows_NT 10.0.26200
+18 verbose node v24.18.0
+19 verbose npm  v11.16.0
+20 verbose exit 1
+21 verbose code 1
+22 error A complete log of this run can be found in: C:\Users\Tarun\Desktop\Kora Apparel\tmp\npm-cache\_logs\2026-11-27T14_17_42_391Z-debug-0.log

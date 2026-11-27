@@ -1,0 +1,1 @@
+export default function ShopPage() { return <main className="empty-page"><p className="eyebrow">ARCHIVE</p><h1>No published products</h1><p>Products appear here only after an administrator publishes verified catalog data.</p></main>; }
