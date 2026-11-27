@@ -6,7 +6,7 @@ const config = [
   js.configs.recommended,
   ...nextVitals,
   ...nextTypeScript,
-  { ignores: [".next/**", "node_modules/**", "coverage/**", "playwright-report/**"] },
+  { ignores: [".next/**", "node_modules/**", "coverage/**", "playwright-report/**", "tmp/**"] },
 ];
 
 export default config;

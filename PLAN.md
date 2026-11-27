@@ -20,6 +20,10 @@ The PDFs contain desktop-oriented reference layouts. No mobile/admin frames, fin
 
 ## Delivery slices
 
+The owner has authorized Phase 3 to begin with the existing dashboard and media foundation. Build the colour and size libraries, categories, collections, products, variants, inventory, global size chart and storefront integration in vertical slices. Keep permanent media deletion and destructive replacement disabled, and track deferred hardening in `TECHNICAL_DEBT.md`. Owner browser acceptance remains separate.
+
+Colour and size library management interfaces are present. Product assignment, categories, collections, product publication and storefront integration are still to be built and verified.
+
 1. Foundation/auth/design system (Phase 1).
 2. Catalog, global attributes, admin product editor, and public catalog/PDP (Phase 2-3 vertical slice).
 3. Stock ledger/reservations and scheduled availability.
@@ -27,6 +31,8 @@ The PDFs contain desktop-oriented reference layouts. No mobile/admin frames, fin
 5. Orders, Shiprocket, invoices, returns/refunds.
 6. CMS, announcements, global size chart, dashboard/operations.
 7. P1/P2 features and production hardening, recovery drills, accessibility/E2E.
+
+Transactional email uses Hostinger SMTP through Nodemailer and durable email jobs. The deployment must schedule the authenticated Node.js email worker and monitor failed jobs.
 
 ## Owner decisions required before live launch
 

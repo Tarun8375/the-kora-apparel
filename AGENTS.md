@@ -14,6 +14,7 @@
 - Do not use fake products, reviews, sales, inventory, analytics, policies, images, or shipping claims. Development fixtures must stay test-only and be labeled.
 - No guest checkout. Anonymous browsing/cart is allowed; authenticated, verified users alone can create checkout intents/orders.
 - Never expose secret environment variables or private/cost/draft data to public routes.
+- Send transactional email through the server-only Nodemailer service and durable PostgreSQL jobs. SMTP failure must not roll back orders or payments.
 
 ## Visual system
 
@@ -35,3 +36,13 @@
 - Do not run destructive database migrations, delete production data, connect live providers, deploy, or create paid resources without explicit owner approval.
 - Use provider test/sandbox structures only until the owner supplies credentials and approves activation.
 - Preserve immutable financial/order records; archive/anonymize rather than deleting them.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->

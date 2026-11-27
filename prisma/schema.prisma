@@ -166,7 +166,36 @@ model AdminMfa {
   userId      String @unique
   secretCiphertext String
   enabledAt   DateTime?
+  lastUsedStep BigInt?
+  enrollmentSessionHash String?
   user        User @relation(fields: [userId], references: [id], onDelete: Restrict)
+  recoveryCodes AdminRecoveryCode[]
+  grants AdminMfaGrant[]
+}
+
+model AdminRecoveryCode {
+  id String @id @default(cuid())
+  mfaId String
+  codeHash String
+  usedAt DateTime?
+  mfa AdminMfa @relation(fields: [mfaId], references: [id], onDelete: Cascade)
+  @@index([mfaId, usedAt])
+}
+
+model AdminMfaGrant {
+  id String @id @default(cuid())
+  mfaId String
+  sessionHash String @unique
+  expiresAt DateTime
+  mfa AdminMfa @relation(fields: [mfaId], references: [id], onDelete: Cascade)
+  @@index([expiresAt])
+}
+
+model AdminMfaAttempt {
+  userId String @id
+  attempts Int @default(0)
+  windowStart DateTime @default(now())
+  lockedUntil DateTime?
 }
 
 model AdminAuditLog {
@@ -211,8 +240,28 @@ model Media {
   kind      MediaKind
   width     Int?
   height    Int?
+  format    String?
+  bytes     Int?
+  status    String @default("READY")
+  sortOrder Int @default(0)
   altText   String?
   createdAt DateTime @default(now())
+  unusedSince DateTime @default(now())
+  references MediaReference[]
+}
+
+model MediaReference {
+  mediaId String
+  source String
+  entityType String
+  entityId String
+  field String
+  status String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @default(now()) @updatedAt
+  media Media @relation(fields: [mediaId], references: [id], onDelete: Restrict)
+  @@id([source, entityType, entityId, field, mediaId])
+  @@index([mediaId, status])
 }
 
 model Product {

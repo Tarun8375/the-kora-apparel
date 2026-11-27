@@ -19,7 +19,7 @@
 | Legal seller identity, geography, INR/currency confirmation, GST/HSN | Blocked | Invoice, tax, policies, final checkout. |
 | Shipping origin, rates, free-shipping threshold, COD rules | Blocked | Delivery quotes, checkout, fulfillment. |
 | Return/exchange, preorder, reservation and late-payment policy | Blocked | Returns, allocation and exception workflows. |
-| Razorpay, Shiprocket, Cloudinary, Resend, Google OAuth credentials | Blocked | Provider activation; test structures only until supplied. |
+| Razorpay, Shiprocket, Cloudinary, Hostinger SMTP, Google OAuth credentials | Blocked | Provider activation; test structures only until supplied. |
 | Initial owner email and MFA enrollment | Blocked | Secure admin activation. |
 | Final brand logo/accent, product/campaign assets, catalog/SKUs, size chart, announcement copy | Blocked | Public product and campaign publication. |
 | Hosting/worker and backup/retention choices | Blocked | Production deployment/recovery commitments. |

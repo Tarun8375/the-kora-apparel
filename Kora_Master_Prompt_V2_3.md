@@ -326,7 +326,7 @@ Use the following architecture:
 
 - Cloudinary for product and campaign media
 
-- Resend for transactional emails
+- Nodemailer with Hostinger Webmail SMTP for transactional emails. Queue delivery in durable PostgreSQL jobs; use a development-only test transport without SMTP credentials. Email delivery must not affect committed order or payment outcomes.
 
 - GA4 and Meta Pixel for analytics, subject to consent
 

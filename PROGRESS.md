@@ -1,31 +1,45 @@
 # KORA APPAREL Progress
 
-## Current status
+## Phase 3: started
 
-**Phase 1 - active.** Repository was empty except for the specification, local UI skill, and five supplied design-reference PDFs.
+- The size library now supports protected manual creation, search, editing, display ordering, archive and restore, normalized uniqueness, reference counts and audited mutations. Deletion is unavailable. Product assignment and enforcement of active-only selection remain unimplemented. No sizes were seeded.
+- Latest validation passed lint, typecheck, production build and 30 automated tests. Two database tests were skipped. The size route test covers unauthorized access; authenticated CRUD and owner browser acceptance remain unverified.
 
-### Completed
+- The owner authorized Phase 3 to proceed with the existing admin and media foundation. The colour library now offers protected search, creation, editing, archiving and restoration, with manual HEX input and preview. Colour mutations are audited and names are unique after normalization. No colours are seeded. Deletion is unavailable. The product editor, colour assignment and active-only assignment enforcement are not implemented.
+- Latest checks passed lint, typecheck, production build and 29 automated tests. Two database tests were skipped in this run. The new route test verifies unauthorized access; real authenticated colour CRUD and browser acceptance remain unverified.
+- Categories, collections, product and variant management, inventory, global size chart and published product storefront integration remain outstanding.
 
-- Read `Kora_Master_Prompt_V2_3.md` and `SKILL.md`.
-- Indexed all five supplied reference files and mapped their required route compositions.
-- Established repository operating rules, phased plan, decision log, and launch blockers.
+## Phase 2: admin and media — started, not validated
 
-### In progress
+- The sidebar now displays the requested nested groups with unavailable destinations identified, and supports menu collapse. The header shows breadcrumbs for the implemented routes and a profile disclosure with the session's verified MFA state and logout. Page header, statistic, empty-state and pagination primitives are used on existing screens. Other requested shared controls and responsive authenticated visual review remain outstanding.
+- Previous checks passed lint, typecheck, production build, 30 automated tests including both rollback-only development database tests, and two anonymous Playwright tests. Authenticated browser acceptance remains unverified.
 
-- Create Next.js/TypeScript/Tailwind foundation.
-- Define tokens, service boundaries, database ownership, schema, environment validation, and authentication guardrails.
-- Prisma schema validation, TypeScript, and lint pass. Foundation unit tests added for two-role and colour-input rules; production build verification is in progress.
-- Production build passed. Unit tests: 2 passed. Prisma schema validation passed using temporary local PostgreSQL URLs (no database connection/migration was attempted).
+- The owner accepts the dashboard and media foundation for continued development. Remaining dashboard components and owner browser validation are deferred. See `TECHNICAL_DEBT.md`.
+- Latest checks after the accelerated-directive changes passed lint, typecheck and production build. The default automated suite passed 28 tests and skipped two database tests. The two rollback-only database tests passed in the preceding run. No authenticated browser acceptance test was performed.
 
-### Not started
+- Media lifecycle work is in progress. Additive migration `202611270006_media_lifecycle` is applied. PostgreSQL tracks references and product-reference triggers. CMS edit reservations and reconciliation now have a durable worker with leases, retry, and an MFA-protected retry endpoint. Worker failure tests mock the database and CMS. Real cross-database synchronization, partial-failure recovery and stale job behavior still require integration testing. Safe replacement, deletion, cleanup and concurrent cross-database validation remain outstanding. Destructive media controls remain unavailable.
+- Lint, typecheck and production build passed after the retry endpoint was added. The automated run passed 30 tests, including the two rollback-only database tests against the configured development database. No isolated test database was configured and no authenticated browser or lifecycle end-to-end test was run.
 
-- Catalog/storefront, inventory, checkout/payment, fulfillment, CMS/admin workflows, and launch hardening.
+- Admin sign-in now redirects to the dashboard immediately after an existing authenticator or recovery code is verified. Initial enrollment still displays one-time recovery codes and requires an acknowledgment before navigation. The dark authentication screen and collapsible admin menu have been simplified; a real authenticated browser walkthrough remains unverified.
+- Cloudinary credentials were reloaded and the SDK ping, signed disposable image upload, asset retrieval and deletion all succeeded. A prior attempt's response was ambiguous and its generated identifier was not retained, so its cleanup cannot be independently confirmed.
+- Added Cloudinary upload/URL services, image-byte validation and a protected upload/read API. The additive `202611270002_media_metadata` migration was applied to the development database. Uploads record a pending intent before provider access; automated reconciliation is not implemented.
+- The media library supports multiple sequential uploads, grid/list browsing, existing-image previews, URL copying, alt-text edits, search and pagination. Persistent drag-and-drop ordering and keyboard move controls are implemented, as is a reusable media selector. The additive `202611270005_media_order` migration is applied; the PostgreSQL ordering integration test runs in a rollback-only transaction. Other metadata editing, cross-database reference tracking, safe deletion/replacement and orphan cleanup remain incomplete. Deletion is not exposed while reference verification is unreliable.
+- Admin overview and media UI/API require an ADMIN session with a current session-bound MFA grant. The database has one administrator and one enabled MFA enrollment; the owner browser session and end-to-end dashboard access have not been independently verified.
+- Lint, typecheck and production build passed; 27 automated tests including two rollback-only database tests passed. Two anonymous Playwright tests passed. The authenticated browser workflow, application upload flow, media references, deletion protection and accessibility remain unverified.
+- Owner login and MFA browser acceptance, media reconciliation and cross-store reference-safe operations remain outstanding.
 
-## Phase 1 blockers before completion
+## Phase 1: authentication and infrastructure — incomplete
 
-- No PostgreSQL/MongoDB instances or credentials are supplied. A Prisma migration must not be created/applied against an unknown or production database without owner authorization.
-- Initial admin email/MFA enrollment, Google OAuth, and transactional email credentials are pending owner input. The role/auth scaffolding is present; no account or admin is seeded.
+- Neon pooled and direct PostgreSQL connections and MongoDB Atlas ping were verified previously. Initial PostgreSQL migration `202611270001_initial` was applied; no business data or administrator was seeded. MongoDB development DNS workaround remains in place.
+- Google OAuth credentials and `NEXTAUTH_URL` are configured locally. Auth.js has a verified-email check and rejects unsafe automatic account linking; database role defaults to USER. A Google sign-in/sign-out UI is present, but a real Google browser registration, login, logout and session persistence have not been verified.
+- An interactive `npm run admin:init` command promotes one existing Google-linked USER only after explicit typed confirmation; a database advisory lock prevents simultaneous first-admin creation. Non-interactive refusal was verified. One administrator now exists, so bootstrap must not be repeated; its real interactive execution was not observed by the assistant.
+- Migrations `202611270003_admin_mfa` and `202611270004_mfa_enrollment_binding` are applied. Admin MFA has restricted session-bound enrollment, QR/manual setup, AES-256-GCM secret storage, TOTP replay protection, scrypt-hashed single-use recovery codes, PostgreSQL-backed per-user attempt limiting, 30-minute session-bound grants, eight-hour Auth.js sessions and sign-out grant deletion. The local MFA encryption-key placeholder was replaced with a random 32-byte Base64 key after confirming no existing MFA enrollment records. Restart the development server and securely back up this key; changing it makes stored secrets unreadable.
+- Prisma migration status is current. Schema comparison reports three existing custom `ProductColor`/`ProductVariant` constraints that are intentionally in SQL but not represented in the Prisma model; do not remove them to silence drift.
+- The MFA route and workflow tests use mocked persistence; a separate rollback-only PostgreSQL test verified the attempt counter and left no test record. Database-backed concurrent MFA challenges, real Google OAuth, browser-based owner enrollment/logout/session expiration and real admin initialization are not yet verified. Recovery-code display occurs once; losing the enrollment session before completing setup requires a recovery procedure that is not yet implemented.
+- Password authentication, email verification, password reset, registration UI, anonymous cart merge and checkout authorization are not implemented. Password sign-in remains disabled. Checkout and cart services are not yet implemented.
+- The Nodemailer service and authenticated PostgreSQL job worker exist. Retries are at least once and cannot guarantee duplicate-free SMTP delivery after an ambiguous failure. Provider verification, robust duplicate handling, worker scheduling and end-to-end tests remain outstanding. SMTP credentials are not required for unrelated development.
+- Lint, typecheck, production build and 23 automated tests passed. These do not establish real owner authentication or complete database/browser MFA coverage.
 
-## Validation record
+## Next steps
 
-No executable project existed at phase start. Toolchain/dependency installation and Phase 1 checks will be recorded here when complete.
+Continue Phase 3 modules. Verify the existing administrator's Google OAuth login, MFA challenge, recovery, logout and session isolation in a browser. Complete password authentication and the remaining database/browser integration tests before launch. SMTP remains deferred for unrelated development.
