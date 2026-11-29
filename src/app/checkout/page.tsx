@@ -1,0 +1,1 @@
+import {requireUser}from"@/server/auth/guards";import{CheckoutView}from"./checkout-view";export default async function Page(){const user=await requireUser();return <CheckoutView contact={user.email??user.name??"Signed-in customer"}/>}

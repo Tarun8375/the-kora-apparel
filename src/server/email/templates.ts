@@ -1,0 +1,5 @@
+import "server-only";
+import { enqueueEmail } from "./queue";
+type Notice="WELCOME"|"ORDER_CONFIRMATION"|"PAYMENT_CONFIRMATION"|"PAYMENT_FAILURE"|"SHIPMENT_DISPATCHED"|"DELIVERED"|"CANCELLED"|"RETURN_UPDATE"|"EXCHANGE_UPDATE"|"REFUND_CONFIRMATION";
+const subject:Record<Notice,string>={WELCOME:"Welcome to KORA APPAREL",ORDER_CONFIRMATION:"Your KORA order",PAYMENT_CONFIRMATION:"Payment confirmed",PAYMENT_FAILURE:"Payment needs attention",SHIPMENT_DISPATCHED:"Your order is dispatched",DELIVERED:"Your order is delivered",CANCELLED:"Order update",RETURN_UPDATE:"Return update",EXCHANGE_UPDATE:"Exchange update",REFUND_CONFIRMATION:"Refund update"};
+export async function queueCommerceNotice(tx:Parameters<typeof enqueueEmail>[0],notice:Notice,to:string,reference:string,text:string){if(process.env.EMAIL_DELIVERY_ENABLED!=="true"||!process.env.SMTP_USER||!process.env.SMTP_PASSWORD)return null;return enqueueEmail(tx,`email/${notice}/${reference}`,{to,subject:subject[notice],text,html:`<main style="font-family:Arial,sans-serif;color:#121212"><h1>KORA APPAREL</h1><p>${text}</p></main>`})}

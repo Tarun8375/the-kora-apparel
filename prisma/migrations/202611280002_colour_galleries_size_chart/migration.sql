@@ -1,0 +1,2 @@
+ALTER TABLE "ProductColorMedia" ADD CONSTRAINT "ProductColorMedia_mediaId_fkey" FOREIGN KEY ("mediaId") REFERENCES "Media"("id") ON DELETE RESTRICT ON UPDATE CASCADE;
+CREATE TABLE "GlobalSizeChart" ("id" TEXT NOT NULL, "format" TEXT NOT NULL DEFAULT 'TABLE', "imageMediaId" TEXT, "table" JSONB, "instructions" TEXT, "enabled" BOOLEAN NOT NULL DEFAULT false, "publishedAt" TIMESTAMP(3), "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP, "updatedAt" TIMESTAMP(3) NOT NULL, CONSTRAINT "GlobalSizeChart_pkey" PRIMARY KEY ("id"));

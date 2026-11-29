@@ -15,10 +15,11 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
-    "db:generate": "prisma generate",
+    "db:generate": "node --env-file=.env.local node_modules/prisma/build/index.js generate",
     "db:validate": "prisma validate",
     "db:migrate": "prisma migrate dev",
-    "db:deploy": "prisma migrate deploy",
+    "db:deploy": "node --env-file=.env.local node_modules/prisma/build/index.js migrate deploy",
+    "db:status": "node --env-file=.env.local node_modules/prisma/build/index.js migrate status",
     "admin:init": "tsx scripts/init-admin.ts"
   },
   "dependencies": {
@@ -33,6 +34,7 @@
     "nodemailer": "^7.0.13",
     "otpauth": "9.4.1",
     "qrcode": "1.5.4",
+    "razorpay": "^2.9.6",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "sharp": "^0.35.5",

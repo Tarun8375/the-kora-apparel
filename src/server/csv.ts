@@ -1,0 +1,1 @@
+import "server-only"; export function csvCell(value:unknown){const text=String(value??"");const safe=/^[=+\-@]/.test(text)?`'${text}`:text;return `"${safe.replace(/"/g,'""')}"`;}export function csv(rows:unknown[][]){return rows.map(row=>row.map(csvCell).join(",")).join("\r\n");}

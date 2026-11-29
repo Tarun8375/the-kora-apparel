@@ -1,0 +1,1 @@
+import { requireAdmin } from "@/server/auth/guards"; import { CatalogLibrary } from "@/components/admin/catalog-library"; export default async function Page(){await requireAdmin();return <CatalogLibrary kind="categories" title="Categories"/>}

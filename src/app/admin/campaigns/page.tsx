@@ -1,0 +1,1 @@
+import { requireAdmin } from "@/server/auth/guards"; import { CampaignEditor } from "@/components/admin/campaign-editor"; export default async function Page(){await requireAdmin();return <CampaignEditor/>}

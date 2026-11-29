@@ -1,0 +1,8 @@
+import "server-only";
+import { connectMongo } from "@/lib/mongodb";
+import { storedPage } from "@/server/media/cms-schema";
+export async function publishedPage(slug:string){const db=(await connectMongo()).connection.db;if(!db)return null;const doc=await db.collection("cms_pages").findOne({slug,status:"PUBLISHED",$or:[{publishedAt:null},{publishedAt:{$lte:new Date()}}]});const parsed=doc&&storedPage.safeParse(doc);return parsed?.success?parsed.data:null}
+export async function publishedHome(){return publishedPage("home")}
+export async function homePage(){const db=(await connectMongo()).connection.db;if(!db)return null;const doc=await db.collection("cms_pages").findOne({slug:"home"});const parsed=doc&&storedPage.safeParse(doc);return parsed?.success?parsed.data:null}
+export async function cmsPage(slug:string){const db=(await connectMongo()).connection.db;if(!db)return null;const doc=await db.collection("cms_pages").findOne({slug});const parsed=doc&&storedPage.safeParse(doc);return parsed?.success?parsed.data:null}
+export async function activeHomepageCampaigns(){const db=(await connectMongo()).connection.db;if(!db)return[];const now=new Date();const docs=await db.collection("cms_pages").find({slug:/^campaign--/,status:"PUBLISHED",$or:[{publishedAt:null},{publishedAt:{$lte:now}}]}).toArray();return docs.flatMap(doc=>{const parsed=storedPage.safeParse(doc);const campaign=parsed?.success&&parsed.data.blocks.find(block=>block.type==="campaign");if(!campaign||campaign.data.placement!=="HOMEPAGE"||!campaign.data.visible)return[];if((campaign.data.startAt&&new Date(campaign.data.startAt)>now)||(campaign.data.endAt&&new Date(campaign.data.endAt)<=now))return[];return[campaign.data]})}

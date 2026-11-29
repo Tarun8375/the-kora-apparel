@@ -1,0 +1,1 @@
+import{z}from"zod";import{unsubscribe}from"@/server/marketing/newsletter";export const runtime="nodejs";export async function POST(request:Request){try{const token=z.object({token:z.string().min(20).max(200)}).parse(await request.json()).token;await unsubscribe(token);return Response.json({ok:true})}catch{return Response.json({error:"Invalid unsubscribe request"},{status:400})}}

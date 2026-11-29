@@ -1,0 +1,2 @@
+import { describe, expect, it } from "vitest"; import { calculateFinance } from "@/server/finance/service";
+describe("finance calculations",()=>{it("keeps money in paise and never invents historical profit",()=>{const summary=calculateFinance({capturedRevenuePaise:10000,discountPaise:500,refundPaise:1000,expensesPaise:700});expect(summary.netSalesPaise).toBe(8500);expect(summary.grossProfitPaise).toBeNull();expect(summary.netProfitPaise).toBeNull()})});

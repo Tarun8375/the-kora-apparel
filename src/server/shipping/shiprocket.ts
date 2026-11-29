@@ -1,0 +1,9 @@
+import "server-only";
+export class ShiprocketConfigurationError extends Error {}
+const base="https://apiv2.shiprocket.in/v1/external";
+export function shiprocketConfigured(){return Boolean(process.env.SHIPROCKET_EMAIL&&process.env.SHIPROCKET_PASSWORD&&process.env.SHIPROCKET_CHANNEL_ID)}
+export async function shiprocketToken(){const email=process.env.SHIPROCKET_EMAIL,password=process.env.SHIPROCKET_PASSWORD;if(!email||!password)throw new ShiprocketConfigurationError("Shiprocket is not configured.");const response=await fetch(`${base}/auth/login`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email,password}),cache:"no-store"});if(!response.ok)throw new ShiprocketConfigurationError("Shiprocket authentication failed.");const body=await response.json() as {token?:string};if(!body.token)throw new ShiprocketConfigurationError("Shiprocket did not return an access token.");return body.token}
+export async function shiprocketReadOnly(path:string){const token=await shiprocketToken(),response=await fetch(`${base}${path}`,{headers:{Authorization:`Bearer ${token}`},cache:"no-store"});if(!response.ok)throw new ShiprocketConfigurationError(`Shiprocket read-only request failed (${response.status}).`);return response.json() as Promise<unknown>}
+export async function serviceability(pickupPincode:string,deliveryPincode:string,weightGrams:number){if(!/^\d{6}$/.test(pickupPincode)||!/^\d{6}$/.test(deliveryPincode)||!Number.isInteger(weightGrams)||weightGrams<1)throw new ShiprocketConfigurationError("Invalid serviceability request.");const kg=(weightGrams/1000).toFixed(3);return shiprocketReadOnly(`/courier/serviceability/?pickup_postcode=${encodeURIComponent(pickupPincode)}&delivery_postcode=${encodeURIComponent(deliveryPincode)}&weight=${kg}&cod=0`)}
+export function shiprocketMutationsEnabled(){return process.env.SHIPROCKET_OPERATIONS_ENABLED==="true"}
+export { base as shiprocketApiBase };

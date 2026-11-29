@@ -1,0 +1,10 @@
+CREATE TABLE "CustomerTag" ("id" TEXT NOT NULL, "name" TEXT NOT NULL, "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP, CONSTRAINT "CustomerTag_pkey" PRIMARY KEY ("id"));
+CREATE UNIQUE INDEX "CustomerTag_name_key" ON "CustomerTag"("name");
+CREATE TABLE "CustomerTagAssignment" ("customerId" TEXT NOT NULL, "tagId" TEXT NOT NULL, CONSTRAINT "CustomerTagAssignment_pkey" PRIMARY KEY ("customerId","tagId"));
+ALTER TABLE "CustomerTagAssignment" ADD CONSTRAINT "CustomerTagAssignment_customerId_fkey" FOREIGN KEY ("customerId") REFERENCES "Customer"("id") ON DELETE RESTRICT ON UPDATE CASCADE;
+ALTER TABLE "CustomerTagAssignment" ADD CONSTRAINT "CustomerTagAssignment_tagId_fkey" FOREIGN KEY ("tagId") REFERENCES "CustomerTag"("id") ON DELETE RESTRICT ON UPDATE CASCADE;
+CREATE TABLE "CustomerNote" ("id" TEXT NOT NULL, "customerId" TEXT NOT NULL, "actorId" TEXT NOT NULL, "body" TEXT NOT NULL, "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP, CONSTRAINT "CustomerNote_pkey" PRIMARY KEY ("id"));
+CREATE INDEX "CustomerNote_customerId_createdAt_idx" ON "CustomerNote"("customerId","createdAt");
+ALTER TABLE "CustomerNote" ADD CONSTRAINT "CustomerNote_customerId_fkey" FOREIGN KEY ("customerId") REFERENCES "Customer"("id") ON DELETE RESTRICT ON UPDATE CASCADE;
+CREATE TABLE "FinanceExpense" ("id" TEXT NOT NULL, "category" TEXT NOT NULL, "amountPaise" INTEGER NOT NULL, "occurredAt" TIMESTAMP(3) NOT NULL, "note" TEXT, "createdById" TEXT NOT NULL, "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP, CONSTRAINT "FinanceExpense_pkey" PRIMARY KEY ("id"));
+CREATE INDEX "FinanceExpense_occurredAt_category_idx" ON "FinanceExpense"("occurredAt","category");

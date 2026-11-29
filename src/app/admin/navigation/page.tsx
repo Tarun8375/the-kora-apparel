@@ -1,0 +1,1 @@
+import { requireAdmin } from "@/server/auth/guards"; import { NavigationEditor } from "@/components/admin/navigation-editor"; export default async function Page(){await requireAdmin();return <NavigationEditor/>}

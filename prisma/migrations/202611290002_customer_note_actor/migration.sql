@@ -1,0 +1,1 @@
+ALTER TABLE "CustomerNote" ADD CONSTRAINT "CustomerNote_actorId_fkey" FOREIGN KEY ("actorId") REFERENCES "User"("id") ON DELETE RESTRICT ON UPDATE CASCADE;

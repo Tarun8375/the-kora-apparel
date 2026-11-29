@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { prisma } from "@/lib/prisma";
+export default async function AdminOrdersPage() { const orders = await prisma.order.findMany({ include: { customer: { include: { user: { select: { email: true } } } } }, orderBy: { createdAt: "desc" }, take: 100 }); return <section><h1>Orders</h1>{orders.length ? <table><thead><tr><th>Number</th><th>Customer</th><th>Order</th><th>Payment</th><th>Total</th></tr></thead><tbody>{orders.map(order => <tr key={order.id}><td><Link href={`/admin/orders/${order.id}` as never}>{order.number}</Link></td><td>{order.customer.user.email ?? "—"}</td><td>{order.status}</td><td>{order.paymentStatus}</td><td>₹{(order.totalPaise / 100).toFixed(2)}</td></tr>)}</tbody></table> : <p>No orders yet.</p>}</section>; }
